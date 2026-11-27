@@ -1,0 +1,104 @@
+name: Bug report
+description: Something in NXTENGAGE isn't working the way it should.
+title: "[Bug]: "
+labels: ["bug", "needs-repro"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this.
+
+        **Account, billing or data problem?** Please don't file it here. Raise a case under **Help & Support** in the app instead, and never paste customer data, API keys, webhook URLs or invoice details into a public issue.
+        **Security problem?** Report it privately as described in [SECURITY.md](https://github.com/soensingh/nxtengage/blob/main/SECURITY.md).
+
+  - type: dropdown
+    id: surface
+    attributes:
+      label: Where did it happen?
+      options:
+        - The NXTENGAGE app
+        - Ingestion API
+        - Web SDK on my website
+        - An email, RCS message or push notification someone received
+        - Documentation
+        - Website (nxtengage.com)
+    validations:
+      required: true
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part?
+      description: Pick everything that applies.
+      multiple: true
+      options:
+        - Sign-in and account
+        - People
+        - Ingestion pipelines and imports
+        - Data Mesh or Data Fabric
+        - Identity resolution and review queue
+        - Audiences
+        - Campaigns
+        - Journeys
+        - Content Manager (templates)
+        - Channel Manager (RCS, Web Push, Email, WhatsApp, SMS)
+        - Message log and reports
+        - Analytics
+        - Workspaces and team
+        - Licenses & Credits
+        - Help & Support
+        - Other (please say which below)
+    validations:
+      required: true
+
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: "Chrome 131 on macOS 15 / Edge on Windows 11"
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open Engage → Journeys and open a journey
+        2. Add an Email step and pick a template
+        3. Click Save
+        4. ...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: What you expected to happen.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: What happened instead. Include any error message word for word.
+    validations:
+      required: true
+
+  - type: textarea
+    id: media
+    attributes:
+      label: Screenshots or a screen recording (optional)
+      description: Drag files here. Please blur customer names, emails, phone numbers and keys before uploading.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched the existing issues and this hasn't been reported yet.
+          required: true
+        - label: This report contains no customer data, API key, webhook URL or other private information.
+          required: true

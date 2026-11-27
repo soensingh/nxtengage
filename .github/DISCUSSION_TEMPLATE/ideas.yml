@@ -1,0 +1,33 @@
+title: "[Idea]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Share an idea for NXTENGAGE. Upvote ideas you like with a thumbs-up reaction; it helps decide what to build next.
+
+  - type: textarea
+    id: idea
+    attributes:
+      label: Your idea
+      description: What should NXTENGAGE do?
+    validations:
+      required: true
+
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it would help
+      description: When would you use it? Bringing in data, building a journey, reporting to your team...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: audience
+    attributes:
+      label: Who is it for?
+      options:
+        - Marketing and growth teams
+        - Data and engineering teams
+        - Both
+    validations:
+      required: false

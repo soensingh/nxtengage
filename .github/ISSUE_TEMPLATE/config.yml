@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, billing or data help
+    url: https://github.com/soensingh/nxtengage#feedback
+    about: Raise a case under Help & Support in the app. Please never post customer data, API keys or invoice details in a public issue.
+  - name: Ideas, questions and show-and-tell
+    url: https://github.com/soensingh/nxtengage/discussions
+    about: Suggest ideas and ask questions in Discussions.
+  - name: Documentation
+    url: https://docs.nxtengage.com
+    about: Guides for the app, the Ingestion API and the Web SDK.

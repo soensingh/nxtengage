@@ -1,0 +1,60 @@
+name: Feature request
+description: Suggest a specific improvement to NXTENGAGE.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the idea. For open-ended brainstorming, [Discussions → Ideas](https://github.com/soensingh/nxtengage/discussions/categories/ideas) is a great place too, and other people can upvote it there.
+
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which area?
+      options:
+        - Data (ingestion, identity resolution, people)
+        - Engage (audiences, campaigns, journeys)
+        - Channels and content
+        - Analytics
+        - Account, billing and team
+        - API, SDK and developer experience
+        - Something else
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation where NXTENGAGE falls short today.
+      placeholder: "When I launch a campaign for a new region, I'd like..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: What would you like to happen?
+      description: How it might work, from your point of view.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Workarounds or alternatives you've tried (optional)
+
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else? (optional)
+      description: Sketches, screenshots or examples from other tools are welcome.
+
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before you submit
+      options:
+        - label: I searched existing issues and Discussions for this idea.
+          required: true
